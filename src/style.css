@@ -1,19 +1,169 @@
-/* -------------------------------- */
-/* ---------- CSS Reset ----------- */
-/* -------------------------------- */
+:root {
+  --color-background: black;
+  --color-text: white;
+  --color-light: #f5f5f5;
+}
 
+/* Global styles */
 * {
-  margin: 0;
-  padding: 0;
   box-sizing: border-box;
 }
 
-ul {
-  list-style: none;
+body {
+  margin: 0;
+  background-color: var(--color-background);
+  color: var(--color-text);
+  font-family: Arial, sans-serif;
 }
 
 img {
+  display: block;
   width: 100%;
+  height: auto;
+  object-fit: cover;
 }
 
-/* Add your styles below */
+/* Navigation */
+.top-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  border-bottom: 1px solid var(--color-light);
+}
+
+.logo {
+  width: 100px;
+}
+
+.nav-links ul {
+  display: flex;
+  gap: 15px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+/* Profile */
+.profile {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.profile-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.avatar {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+}
+
+.profile-info {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.profile-info h1 {
+  margin: 0;
+}
+
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.stats li {
+  display: flex;
+  gap: 5px;
+}
+
+.bio {
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Posts */
+.gallery h2 {
+  margin-bottom: 20px;
+}
+
+.post-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.post-grid li {
+  display: flex;
+}
+
+figure {
+  width: 100%;
+  margin: 0;
+}
+
+figure img {
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+figcaption {
+  padding: 10px 0;
+  text-align: center;
+}
+
+/* Footer */
+footer {
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+  border-top: 1px solid var(--color-light);
+}
+
+/* Tablet */
+@media (min-width: 768px) {
+  .profile-header {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .avatar {
+    width: 250px;
+    height: 250px;
+  }
+
+  .post-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Desktop */
+@media (min-width: 992px) {
+  .post-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
