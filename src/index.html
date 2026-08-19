@@ -1,47 +1,47 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Instagram</title>
+    <title>Instagram Profile</title>
     <link rel="stylesheet" href="style.css" />
   </head>
 
   <body>
-    <!----The Top Navigation--->
     <header class="top-nav">
       <img
         class="logo"
-        src="https://github.com/The-Marcy-Lab-School-Assignments/swe-checkpoint-3-1-html-css-asiaidre30/blob/main/src/img/logo.png?raw=true"
-        alt="instagram logo"
+        src="img/logo.png"
+        alt="Instagram logo"
       />
 
       <nav class="nav-links">
-        <a href="#">Home</a>
-        <a href="#">Notifications</a>
-        <a href="#">Explore</a>
-        <a href="#">Likes</a>
-        <a href="#">Profile</a>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Notifications</a></li>
+          <li><a href="#">Explore</a></li>
+          <li><a href="#">Likes</a></li>
+          <li><a href="#">Profile</a></li>
+        </ul>
       </nav>
     </header>
 
-    <!--Profile-->
     <main class="profile">
       <section class="profile-header">
         <img
           class="avatar"
-          src="https://github.com/The-Marcy-Lab-School-Assignments/swe-checkpoint-3-1-html-css-asiaidre30/blob/main/src/img/Ada_Lovelace_portrait.jpg?raw=true"
-          alt="Ada lovelace portrait"
+          src="img/Ada_Lovelace_portrait.jpg"
+          alt="Ada Lovelace portrait"
         />
 
-        <div class="Profile-info">
+        <div class="profile-info">
           <h1>Ada Lovelace</h1>
 
-          <p class="stats">
-            <span><strong>1000</strong> posts</span>
-            <span><strong>1000</strong> followers</span>
-            <span><strong>1000</strong> following</span>
-          </p>
+          <ul class="stats">
+            <li><strong>1000</strong> posts</li>
+            <li><strong>1000</strong> followers</li>
+            <li><strong>1000</strong> following</li>
+          </ul>
 
           <p class="bio">
             Lorem ipsum dolor sit amet consectetur adipisicing elit. Officia
@@ -52,33 +52,57 @@
         </div>
       </section>
 
-      <!---Gallery-->
       <section class="gallery">
-        <img
-          src="https://github.com/The-Marcy-Lab-School-Assignments/swe-checkpoint-3-1-html-css-asiaidre30/blob/main/src/img/cat-1.jpg?raw=true"
-          alt="cat photo 1"
-        />
-        <img
-          src="https://github.com/The-Marcy-Lab-School-Assignments/swe-checkpoint-3-1-html-css-asiaidre30/blob/main/src/img/cat-2.jpg?raw=true"
-          alt="cat photo 2"
-        />
-        <img
-          src="https://github.com/The-Marcy-Lab-School-Assignments/swe-checkpoint-3-1-html-css-asiaidre30/blob/main/src/img/cat-3.jpg?raw=true"
-          alt="cat photo 3"
-        />
-        <img
-          src="https://github.com/The-Marcy-Lab-School-Assignments/swe-checkpoint-3-1-html-css-asiaidre30/blob/main/src/img/cat-4.jpg?raw=true"
-          alt="cat photo 4"
-        />
-        <img
-          src="https://github.com/The-Marcy-Lab-School-Assignments/swe-checkpoint-3-1-html-css-asiaidre30/blob/main/src/img/cat-5.jpg?raw=true"
-          alt="cat photo 5"
-        />
-        <img
-          src="https://github.com/The-Marcy-Lab-School-Assignments/swe-checkpoint-3-1-html-css-asiaidre30/blob/main/src/img/cat-6.jpg?raw=true"
-          alt="cat photo 6"
-        />
+        <h2>Posts</h2>
+
+        <ul class="post-grid">
+          <li>
+            <figure>
+              <img src="img/cat-1.jpg" alt="Cat photo 1" />
+              <figcaption>Enjoying a quiet moment.</figcaption>
+            </figure>
+          </li>
+
+          <li>
+            <figure>
+              <img src="img/cat-2.jpg" alt="Cat photo 2" />
+              <figcaption>Just relaxing.</figcaption>
+            </figure>
+          </li>
+
+          <li>
+            <figure>
+              <img src="img/cat-3.jpg" alt="Cat photo 3" />
+              <figcaption>Ready for an adventure.</figcaption>
+            </figure>
+          </li>
+
+          <li>
+            <figure>
+              <img src="img/cat-4.jpg" alt="Cat photo 4" />
+              <figcaption>Taking a break.</figcaption>
+            </figure>
+          </li>
+
+          <li>
+            <figure>
+              <img src="img/cat-5.jpg" alt="Cat photo 5" />
+              <figcaption>Another peaceful day.</figcaption>
+            </figure>
+          </li>
+
+          <li>
+            <figure>
+              <img src="img/cat-6.jpg" alt="Cat photo 6" />
+              <figcaption>Feeling curious.</figcaption>
+            </figure>
+          </li>
+        </ul>
       </section>
     </main>
+
+    <footer>
+      <p>Made with 💚 at Marcy Lab School</p>
+    </footer>
   </body>
 </html>
